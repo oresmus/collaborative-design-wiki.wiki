@@ -29,7 +29,7 @@ Ground rules:
 
 * I hope this goes without saying, but **please be civilized** (respectful, not rude).
 
-So where should you add actual content? On an appropriately named new page. (You can then list that page below this line if you want to, for now.)
+So where should you add actual content? On an appropriately named new page. (There is a list of all pages near the top right, which is a good enough "site map" for now.)
 
 Thanks, and enjoy!
 
