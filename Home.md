@@ -7,13 +7,13 @@ Unfortunately **you need a GitHub account to edit this wiki** (which is free and
 
 The main **purpose of this wiki** is to be a place to collect pointers to people and projects related to **collaborative design**, by which I mean the general topic of **many people working together to design something**, as well as **software tools and processes useful for that** (whether they exist today or not). (Some people use the term specifically about "graphic design", but personally I am more interested in collaboratively designing things like complex software systems, nanomachines, social policies, or scientific theories. But anything which fits this general topic is welcome here.)
 
-Especially useful things to add to this wiki include: 
+Especially **useful things to add** to this wiki include: 
 
 * organized pointers to people, their blogs (including **your blog**), mailing lists, forums, websites, software projects, research papers, Wikipedia articles -- but everything should have a synopsis (a short phrase will do) making it clear why you think it's useful here (unless it's in a context that makes that clear, like a list, or otherwise obvious).
 
 * a comparison matrix customized to our interests.
  
-Ground rules: 
+**Ground rules:**
 
 * please don't add things which are completely off-topic, but anything marginally related (or useful for people with this interest to know about) is ok if you keep it organized. **If you're not sure, add it!** 
 
