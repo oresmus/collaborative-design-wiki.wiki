@@ -1,0 +1,1 @@
+Everything added to this wiki, by anyone, whether code or text, is added under the **Apache 2.0 license.** (If you add an idea, this matters -- read the license!) See home page for more info.
