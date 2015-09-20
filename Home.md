@@ -25,7 +25,7 @@ Especially **useful things to add** to this wiki include:
 
 * If you find some **other wiki** or large online resource we should know about, please point to it, but it's not useful to start copying tons of stuff from it to here. We'd rather go there and look at it. Of course it's ok to copy specific things that are very relevant here (license permitting).
 
-* Speaking of licenses, I gave this wiki's underlying GitHub repository an **Apache 2.0 license** (normally used for code). I think that means (roughly) that if you post your own idea here, you're granting everyone a license to use it (in case you happen to patent it). (I'm not a lawyer and that's not legal advice -- read the license! And let us all know if you think I'm wrong about this.)
+* Speaking of licenses, I gave this wiki's underlying GitHub repository an **Apache 2.0 license** (normally used for code). I think that means (roughly) that if you post your own idea here, you're granting everyone a license to use it (in case you happen to patent it). (I'm not a lawyer and that's not legal advice -- read the license! And please let us all know if you think I'm wrong about this.)
 
 * I hope this goes without saying, but **please be civilized** (respectful, not rude).
 
