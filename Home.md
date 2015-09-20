@@ -27,6 +27,8 @@ Especially **useful things to add** to this wiki include:
 
 * Speaking of licenses, I gave this wiki's underlying GitHub repository an **Apache 2.0 license** (normally used for code). I think that means (roughly) that if you post your own idea here, you're granting everyone a license to use it (in case you happen to patent it). (I'm not a lawyer and that's not legal advice -- read the license! And please let us all know if you think I'm wrong about this.)
 
+* As with all git-backed wikis, a complete edit history (of anything that was ever saved) can be viewed by anyone. Don't add anything private, even temporarily -- I know of **no practical way to delete it from the history.**
+
 * I hope this goes without saying, but **please be civilized** (respectful, not rude).
 
 So where should you add actual content? On an appropriately named new page. (There is a list of all pages near the top right, which is a good enough **"site map"** for now.)
