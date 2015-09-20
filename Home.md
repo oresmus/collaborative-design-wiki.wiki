@@ -1,7 +1,7 @@
 Welcome to the **collaborative design wiki!**
 
 This is meant to be a public wiki associated with my personal blog called
-[collaborative design](https://oresmus.github.io/). The blog is just by me (and its commenters), but the wiki is for everyone who shares this interest to contribute to. (There are also blog comments and a forum -- see the blog's [About page](https://oresmus.github.io/about) for details.)
+[collaborative design](https://oresmus.github.io/). The blog is just by me (and its commenters), but the wiki is for everyone who shares this interest to contribute to. (There are also blog comments and a [forum](https://oresmus.github.io/forum) -- see the blog's [About page](https://oresmus.github.io/about) for details.)
 
 Unfortunately **you need a GitHub account to edit this wiki** (which is free and safe to get, but still a roadblock I'd rather not impose on everyone -- so if you know a [[good free wiki host]], please mention it on that page so we can consider moving this wiki there). If you have one, to edit this page, **login and click the edit button** above right (but it might be better to create a new page, and to first read the info below). Notice the **preview** tab above, and remember to use the **save page** button (bottom right) when you're done.
 
