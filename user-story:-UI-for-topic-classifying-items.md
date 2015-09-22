@@ -1,3 +1,7 @@
+(by @oresmus -- feel free to embed questions or enhancements if you sign them; for major revisions or new topics, a new page would be better)
+
+==
+
 This is a kind of "user story" (or a few of them) meant to try to be less vague
 about how the UI (of a software tool supporting OPSN -- see blog post)
 might work for topic-classifying items (posts and comments).
