@@ -1,0 +1,1 @@
+I can't figure out how to include a hyphen in a page title. (I just created a page which I wanted to call "user story -- topic-classifying items", but the dashes all disappeared, so I changed it to "user story: topic classifying items", which is hard to understand due to the 2nd missing hyphen.) --bruce
